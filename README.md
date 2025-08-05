@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ![MacBook Air - 2 (3)](https://user-images.githubusercontent.com/75136330/203812467-8b00176d-9d31-4c09-86c0-8b82b8c661eb.png)
 ![127 0 0 1_5173_ (1)](https://user-images.githubusercontent.com/75136330/203812531-baeb4957-5c7d-4222-a07a-2805b278bdbf.png)
 
@@ -40,3 +41,7 @@ npm run dev
 
 
 
+=======
+# Portfolio_
+A responsive personal portfolio built with React.js and Tailwind CSS to showcase my skills, projects, resume, and contact details. Includes smooth navigation, project previews, and an integrated contact form via EmailJS.
+>>>>>>> 29e58f40e95134682fb9f39c566cc92754f474cb
