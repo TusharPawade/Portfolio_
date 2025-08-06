@@ -1,6 +1,3 @@
-// import images
-import Hero_person from "./assets/images/Hero/T122.jpg";
-
 import HTML from "./assets/images/Skills/html.png";
 import CSS from "./assets/images/Skills/css.png";
 import js from "./assets/images/Skills/js.png";
@@ -26,14 +23,8 @@ import services_logo4 from "./assets/images/Services/Database.png";
 import project1 from "./assets/images/projects/Block.jpg";
 import project2 from "./assets/images/projects/job.jpg";
 import project3 from "./assets/images/projects/E.jpg";
-// import person_project from "./assets/images/projects/T122.jpg";
 
-import avatar1 from "./assets/images/Testimonials/avatar1.png";
-import avatar2 from "./assets/images/Testimonials/avatar2.png";
-import avatar3 from "./assets/images/Testimonials/avatar3.png";
-import avatar4 from "./assets/images/Testimonials/avatar4.png";
-import aboutImage from "./assets/images/About/T122.jpg"
-
+import aboutImage from "./assets/images/About/T122.jpg";
 import Hireme_person from "./assets/images/Hireme/person.png";
 
 
@@ -240,7 +231,7 @@ I’m always eager to learn, grow, and contribute to impactful projects in the t
   btnText: "Hire Me"
 },
   Contact: {
-    title: "Contect Me",
+    title: "Contact Me",
     subtitle: "GET IN TOUCH",
     social_media: [
       {
@@ -260,6 +251,6 @@ I’m always eager to learn, grow, and contribute to impactful projects in the t
     ],
   },
   Footer: {
-    text: "All © Copy Right Reserved 2022",
+    text: "All © Copy Right Reserved 2025",
   },
 };

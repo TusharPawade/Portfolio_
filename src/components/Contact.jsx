@@ -7,7 +7,6 @@ const Contact = () => {
   const { Contact } = content;
   const form = useRef();
 
-  // Sending Email
   const sendEmail = (e) => {
     e.preventDefault();
 
@@ -18,9 +17,7 @@ const Contact = () => {
       .then(
         (result) => {
           console.log(result.text);
-          // Clear all input field values
           form.current.reset();
-          // Success toast message
           toast.success("Email send Successfully");
         },
         (error) => {
@@ -48,7 +45,6 @@ const Contact = () => {
             data-aos="fade-up"
             className="flex-1 flex flex-col gap-5"
           >
-            {/* Input Name as same as email js templates values */}
             <input
               type="text"
               name="from_name"
